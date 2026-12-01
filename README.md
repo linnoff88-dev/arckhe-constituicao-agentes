@@ -1,6 +1,6 @@
 # 📜 Constituição dos Agentes
 
-[![Constituição dos Agentes](capa/capa.png)](https://linnoff88-dev.github.io/arckhe-constituicao-agentes/guia/)
+[![Constituição dos Agentes](capa/capa.png)](https://linnoff88-dev.github.io/arckhe-constituicao-agentes/guia/index.html)
 
 **🇧🇷 [Português](README.md) · 🇺🇸 [English](README.en.md) · 🇪🇸 [Español](README.es.md)**
 
@@ -54,4 +54,4 @@ SignalFire, State of Talent Report 2025 · [Constituição do Claude](https://ww
 
 ---
 
-Análise de Nei Maldaner · [ARCKHÉ AI](https://linnoff88-dev.github.io/arckhe-constituicao-agentes) · conteúdo aberto e gratuito.
+Análise de Nei Maldaner · [ARCKHÉ AI](https://linnoff88-dev.github.io/arckhe-constituicao-agentes/guia/index.html) · conteúdo aberto e gratuito.
