@@ -1,25 +1,26 @@
 <!DOCTYPE html>
 <html lang="en">
 <head>
+<link rel="icon" href="/capa/favicon.ico" type="image/x-icon">
 <meta charset="utf-8">
 <meta name="viewport" content="width=device-width, initial-scale=1">
 <title>Agents' Constitution â€” from Anthropic's culture to the judgment rules of your agents</title>
 <meta name="description" content="The logic of Anthropic's two cultures (people and AI) explained with evidence, and a practical kit to write, check and test the constitution of your company's AI agents.">
-<link rel="alternate" hreflang="pt-BR" href="https://linnoff88-dev.github.io/
-<link rel="alternate" hreflang="en" href="https://linnoff88-dev.github.io/
-<link rel="alternate" hreflang="es" href="https://linnoff88-dev.github.io/
+<link rel="alternate" hreflang="pt-BR" href="https://linnoff88-dev.github.io/arckhe-constituicao-agentes/
+<link rel="alternate" hreflang="en" href="https://linnoff88-dev.github.io/arckhe-constituicao-agentes/
+<link rel="alternate" hreflang="es" href="https://linnoff88-dev.github.io/arckhe-constituicao-agentes/
 <link rel="preconnect" href="https://fonts.googleapis.com">
 <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
 <link href="https://fonts.googleapis.com/css2?family=Sora:wght@400;600;800&family=Inter:wght@400;500;600&family=JetBrains+Mono:wght@400;600&display=swap" rel="stylesheet">
 <style>
   :root{
-    --bg:#0c0c10; --bg2:#14141b; --card:#16161e; --line:#272730;
-    --txt:#e9e9ee; --mut:#9a9aa6; --amb:#E2A23B; --amb2:#f0c070; --sky:#38bdf8; --pro:#cbd5e1;
+    --bg:#0a0a14; --bg2:#14141f; --card:#1a1a2e; --line:#26263a;
+    --txt:#e8e6e0; --mut:#9a97a8; --amb:#6C67BD; --amb2:#aa85b1; --sky:#697B93; --pro:#cbd5e1;
     color-scheme:dark;
   }
   body.light{
-    --bg:#f6f7f9; --bg2:#eceef2; --card:#ffffff; --line:#e1e3ea;
-    --txt:#1a1a22; --mut:#5b5b68; --amb:#b9791d; --amb2:#a16207; --sky:#0369a1; --pro:#b45309;
+    --bg:#0a0a14; --bg2:#14141f; --card:#ffffff; --line:#e1e3ea;
+    --txt:#1a1a22; --mut:#5b5b68; --amb:#6C67BD; --amb2:#6C67BD; --sky:#697B93; --pro:#b45309;
     color-scheme:light;
   }
   body.light .hero .glow{opacity:.5}
@@ -50,7 +51,7 @@
   .lang a{color:var(--mut);padding:.2em .45em;border-radius:6px} .lang a.on{color:var(--amb);background:rgba(226,162,59,.12)}
   .tgl{background:var(--bg2);border:1px solid var(--line);color:var(--txt);width:38px;height:38px;border-radius:10px;cursor:pointer;display:inline-flex;align-items:center;justify-content:center;font-size:1.05rem}
   .tgl:hover{border-color:var(--amb)}
-  .btn{display:inline-block;background:var(--amb);color:#1a1206;font-weight:600;padding:.6em 1.05em;border-radius:10px;font-family:Sora}
+  .btn{display:inline-block;background:var(--amb);color:#0a0a14;font-weight:600;padding:.6em 1.05em;border-radius:10px;font-family:Sora}
   .btn.ghost{background:transparent;color:var(--txt);border:1px solid var(--line)}
   @media(max-width:760px){nav .links a.sec{display:none}}
   @media(max-width:520px){nav .wrap{gap:8px;padding:8px 14px;height:auto;flex-wrap:wrap} nav .links{gap:8px;margin-left:0;width:100%;justify-content:space-between} nav .btn{padding:.45em .7em;font-size:.82rem} .tgl{width:34px;height:34px}}
@@ -84,7 +85,7 @@
   .step{display:grid;grid-template-columns:46px minmax(0,1fr);gap:16px;margin-bottom:26px}
   .step>div,.card{min-width:0}
   p code,li code,td code{overflow-wrap:anywhere}
-  .step .b{width:46px;height:46px;border-radius:12px;background:var(--amb);color:#1a1206;font-family:Sora;font-weight:800;font-size:1.25rem;display:flex;align-items:center;justify-content:center}
+  .step .b{width:46px;height:46px;border-radius:12px;background:var(--amb);color:#0a0a14;font-family:Sora;font-weight:800;font-size:1.25rem;display:flex;align-items:center;justify-content:center}
   .step h3{font-size:1.12rem;margin-bottom:.3em}
   .step p{color:var(--mut);margin:.2em 0 .7em}
   .phase{display:flex;gap:14px;padding:16px 0;border-bottom:1px solid var(--line)}
@@ -126,7 +127,7 @@
     <a class="sec" href="#exemplos">Example</a>
     <span class="lang"><a href="../">PT</a><a class="on" href="./">EN</a><a href="../es/">ES</a></span>
     <button class="tgl" id="themeToggle" aria-label="Toggle theme" title="Toggle theme">ðŸŒ™</button>
-    <a class="btn" href="https://github.com/linnoff88-dev/constituicao-agentes" target="_blank" rel="noopener">GitHub</a>
+    <a class="btn" href="https://github.com/linnoff88-dev/arckhe-constituicao-agentes" target="_blank" rel="noopener">GitHub</a>
   </div>
 </div></nav>
 
@@ -139,10 +140,10 @@
       <p class="lead">Anthropic shapes two cultures at once: one for its people, another for its AI. Understand the logic and write the constitution of your company's agents.</p>
       <div class="cta">
         <a class="btn" href="#guia">Start the guide</a>
-        <a class="btn ghost" href="https://github.com/linnoff88-dev/constituicao-agentes" target="_blank" rel="noopener">View on GitHub</a>
+        <a class="btn ghost" href="https://github.com/linnoff88-dev/arckhe-constituicao-agentes" target="_blank" rel="noopener">View on GitHub</a>
       </div>
     </div>
-    <figure><img src="../assets/banner-en.jpg" alt="Banner: Agents' Constitution, from Anthropic's culture to the judgment rules of your agents"></figure>
+    <figure><img src="../assets/../capa/capa.png" alt="Banner: Agents' Constitution, from Anthropic's culture to the judgment rules of your agents"></figure>
   </div>
 </header>
 
@@ -155,7 +156,7 @@
   <span class="chip">Video</span>
   <h2>Watch the explainer</h2>
   <p class="sub">The project explained in a few minutes.</p>
-  <div style="position:relative;width:min(360px,100%);aspect-ratio:9/16;margin:0 auto;border-radius:16px;overflow:hidden;border:1px solid var(--line,#272730)"><iframe src="https://www.youtube.com/embed/InaeW8YdlEE" title="Watch the explainer" style="position:absolute;inset:0;width:100%;height:100%;border:0" loading="lazy" allowfullscreen></iframe></div>
+  <div style="position:relative;width:min(360px,100%);aspect-ratio:9/16;margin:0 auto;border-radius:16px;overflow:hidden;border:1px solid var(--line,#26263a)"><iframe src="https://www.youtube.com/embed/InaeW8YdlEE" title="Watch the explainer" style="position:absolute;inset:0;width:100%;height:100%;border:0" loading="lazy" allowfullscreen></iframe></div>
 </div></section>
 
 
@@ -163,7 +164,7 @@
   <span class="chip">What it is</span>
   <h2>An analysis and a kit to put it into practice</h2>
   <p class="sub">First the logic, separating evidence from opinion. Then the tools to bring the idea to the agents of a real company.</p>
-  <figure style="margin:0 0 26px;border-radius:16px;overflow:hidden;border:1px solid var(--line);box-shadow:0 30px 80px -30px #000"><img src="../assets/banner-grade-en.jpg" alt="Banner with the six parts of the constitution: mission, priorities, limits, asking for help, hard cases and review cycle" loading="lazy" style="width:100%;display:block"></figure>
+  <figure style="margin:0 0 26px;border-radius:16px;overflow:hidden;border:1px solid var(--line);box-shadow:0 30px 80px -30px #000"><img src="../assets/../capa/capa.png" alt="Banner with the six parts of the constitution: mission, priorities, limits, asking for help, hard cases and review cycle" loading="lazy" style="width:100%;display:block"></figure>
   <div class="grid g3">
     <div class="card"><h3>ðŸ§­ Two cultures, one goal</h3><p>For people: autonomy and mission. For AI: principles and criteria for judgment. In both, acting well when no one is watching.</p></div>
     <div class="card"><h3>ðŸ” Evidence separated from hypothesis</h3><p>What the 2025 numbers show, what they do not prove, and where the Maslow explanation is plausible but not demonstrated.</p></div>
@@ -174,7 +175,7 @@
 <section id="logica"><div class="wrap">
   <span class="chip">The logic</span>
   <h2>From human talent to the AI constitution</h2>
-  <p class="sub">A summary of the full analysis, which is in <a href="https://github.com/linnoff88-dev/constituicao-agentes/blob/main/docs/LOGICA.md" target="_blank" rel="noopener">docs/LOGICA.md</a> (in Portuguese).</p>
+  <p class="sub">A summary of the full analysis, which is in <a href="https://github.com/linnoff88-dev/arckhe-constituicao-agentes/blob/main/docs/LOGICA.md" target="_blank" rel="noopener">docs/LOGICA.md</a> (in Portuguese).</p>
 
   <h3 class="sub2">1. What the numbers show</h3>
   <div class="grid g3">
@@ -265,7 +266,7 @@
   <div class="step"><div class="b">1</div><div>
     <h3>Download the kit</h3>
     <p>From the terminal, or on GitHub via <em>Code â†’ Download ZIP</em>.</p>
-<pre><span class="k">git clone</span> <span class="s">https://github.com/linnoff88-dev/constituicao-agentes</span>
+<pre><span class="k">git clone</span> <span class="s">https://github.com/linnoff88-dev/arckhe-constituicao-agentes</span>
 <span class="k">cd</span> constituicao-agentes</pre>
   </div></div>
 
@@ -313,7 +314,7 @@ n8n / API                â†’ <span class="s">system message</span></pre>
 <section id="exemplos"><div class="wrap">
   <span class="chip">Example</span>
   <h2>A clinic, filled in from start to finish</h2>
-  <p class="sub">Fictional example of a customer-service agent on WhatsApp. Full file at <a href="https://github.com/linnoff88-dev/constituicao-agentes/blob/main/exemplos/clinica-atendimento.md" target="_blank" rel="noopener">exemplos/clinica-atendimento.md</a> (in Portuguese).</p>
+  <p class="sub">Fictional example of a customer-service agent on WhatsApp. Full file at <a href="https://github.com/linnoff88-dev/arckhe-constituicao-agentes/blob/main/exemplos/clinica-atendimento.md" target="_blank" rel="noopener">exemplos/clinica-atendimento.md</a> (in Portuguese).</p>
   <div class="grid g2">
     <div class="card"><h3>Mission</h3><p>Serve patients quickly and with care, booking and rescheduling appointments, without ever replacing the decision of a health professional.</p></div>
     <div class="card"><h3>Limits</h3><p>Never give a diagnosis or recommend medication, never waive a fee, never pass one patient's data to another person.</p></div>
@@ -333,7 +334,7 @@ n8n / API                â†’ <span class="s">system message</span></pre>
   <h2>Management becomes even more important</h2>
   <p class="sub">The contest will not be only over who has the smartest model, but over who best organizes knowledge, people, processes, agents, evaluation and learning.</p>
   <div class="phase"><div class="tag">Now</div><div class="d"><strong>Analysis + kit</strong><span>Logic of the two cultures, 9-section template, clinic example, drafting prompt, test cases and checker.</span></div></div>
-  <div class="phase"><div class="tag">Ready</div><div class="d"><strong><a href="https://linnoff88-dev.github.io/ target="_blank" rel="noopener">Quick course: Agent Constitution v6.2</a></strong><span>5 lessons of about 15 minutes: you leave with your company's constitution written and tested, in the AI chat you already use.</span></div></div>
+  <div class="phase"><div class="tag">Ready</div><div class="d"><strong><a href="https://linnoff88-dev.github.io/arckhe-constituicao-agentes/ target="_blank" rel="noopener">Quick course: Agent Constitution v6.2</a></strong><span>5 lessons of about 15 minutes: you leave with your company's constitution written and tested, in the AI chat you already use.</span></div></div>
   <div class="phase"><div class="tag">Later</div><div class="d"><strong>More examples by industry</strong><span>Restaurant, hotel, office and store, in the same format as the clinic.</span></div></div>
   <p class="quote">Before, the challenge was hiring people with good values and teaching them processes. Now, on top of that, we will have to build agents capable of interpreting those values, carrying out the processes and recognizing when they need to ask for help.</p>
 </div></section>
@@ -342,7 +343,7 @@ n8n / API                â†’ <span class="s">system message</span></pre>
   <div class="wrap">
     <div class="pill">Markdown</div><div class="pill">Python 3</div><div class="pill">CC0 Â· Claude's constitution as a reference</div>
     <p style="margin-top:18px">Agents' Constitution Â· analysis by Nei Maldaner Â·
-      <a href="https://github.com/linnoff88-dev/constituicao-agentes">linnoff88-dev/constituicao-agentes</a> Â·
+      <a href="https://github.com/linnoff88-dev/arckhe-constituicao-agentes">linnoff88-dev/constituicao-agentes</a> Â·
       <a href="https://ARCKHÉ AI">ARCKHÉ AI</a></p>
   </div>
 </footer>

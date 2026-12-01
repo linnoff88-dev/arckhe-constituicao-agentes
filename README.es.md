@@ -1,6 +1,6 @@
 # ê°Å¸âÅ ConstituciêÂ³n de los Agentes
 
-[![ConstituciêÂ³n de los Agentes](guia/assets/banner-es.jpg)](https://linnoff88-dev.github.io/
+[![ConstituciêÂ³n de los Agentes](guia/assets/capa/capa.png)](https://linnoff88-dev.github.io/arckhe-constituicao-agentes/
 
 **ê°Å¸â¡Â§ê°Å¸â¡Â· [PortuguêÂªs](README.md) êÂ· ê°Å¸â¡Âºê°Å¸â¡Â¸ [English](README.en.md) êÂ· ê°Å¸â¡Âªê°Å¸â¡Â¸ [EspaêÂ±ol](README.es.md)**
 
@@ -10,13 +10,13 @@ Este proyecto explica una idea: Anthropic atrae talento con propêÂ³sito y a
 
 ## ê°Å¸ââ GuêÂ­a de uso
 
-GuêÂ­a completa (landing + paso a paso): **https://linnoff88-dev.github.io/
+GuêÂ­a completa (landing + paso a paso): **https://linnoff88-dev.github.io/arckhe-constituicao-agentes/
 
 ê°Å¸Å½Â¬ Video: https://www.youtube.com/shorts/InaeW8YdlEE
 
 ## ê°Å¸Å½â Curso rêÂ¡pido
 
-5 clases de unos 15 minutos: **https://linnoff88-dev.github.io/
+5 clases de unos 15 minutos: **https://linnoff88-dev.github.io/arckhe-constituicao-agentes/
 
 ## QuêÂ© hay aquêÂ­
 
@@ -34,7 +34,7 @@ Los archivos del kit estêÂ¡n en portuguêÂ©s.
 ## Uso rêÂ¡pido
 
 ```bash
-git clone https://github.com/linnoff88-dev/constituicao-agentes
+git clone https://github.com/linnoff88-dev/arckhe-constituicao-agentes
 cd constituicao-agentes
 cp modelo/constituicao-modelo.md minha-constituicao.md
 # completa (a mano o con el prompt-rascunho) y revisa:

@@ -1,6 +1,6 @@
 # ðŸ“œ Agents' Constitution
 
-[![Agents' Constitution](guia/assets/banner-en.jpg)](https://linnoff88-dev.github.io/
+[![Agents' Constitution](guia/assets/capa/capa.png)](https://linnoff88-dev.github.io/arckhe-constituicao-agentes/
 
 **ðŸ‡§ðŸ‡· [Português](README.md) Â· ðŸ‡ºðŸ‡¸ [English](README.en.md) Â· ðŸ‡ªðŸ‡¸ [Espaê±ol](README.es.md)**
 
@@ -10,13 +10,13 @@ This project explains one idea: Anthropic attracts talent with purpose and auton
 
 ## ðŸ“– User guide
 
-Full guide (landing + step by step): **https://linnoff88-dev.github.io/
+Full guide (landing + step by step): **https://linnoff88-dev.github.io/arckhe-constituicao-agentes/
 
 ðŸŽ¬ Video: https://www.youtube.com/shorts/InaeW8YdlEE
 
 ## ðŸŽ“ Quick course
 
-5 lessons of about 15 minutes: **https://linnoff88-dev.github.io/
+5 lessons of about 15 minutes: **https://linnoff88-dev.github.io/arckhe-constituicao-agentes/
 
 ## What's here
 
@@ -34,7 +34,7 @@ The kit files are in Portuguese.
 ## Quick start
 
 ```bash
-git clone https://github.com/linnoff88-dev/constituicao-agentes
+git clone https://github.com/linnoff88-dev/arckhe-constituicao-agentes
 cd constituicao-agentes
 cp modelo/constituicao-modelo.md minha-constituicao.md
 # fill it in (by hand or with the drafting prompt) and check:
