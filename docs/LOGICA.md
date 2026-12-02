@@ -1,6 +1,6 @@
 # A lêÂ³gica: duas culturas, um mesmo objetivo
 
-> AnêÂ¡lise de Nei Maldaner (ARCKHê), outubro de 2026. Base: o texto "Anthropic: como propêÂ³sito, talento e
+> AnêÂ¡lise de Nei Maldaner (ARCKHÉ), outubro de 2026. Base: o texto "Anthropic: como propêÂ³sito, talento e
 > valores podem construir uma vantagem competitiva na corrida da IA".
 
 ## 1. A hipêÂ³tese
