@@ -1,6 +1,6 @@
 # ðŸ“œ Agents' Constitution
 
-[![Agents' Constitution](guia/assets/capa/capa.png)](https://linnoff88-dev.github.io/arckhe-constituicao-agentes/
+[![Agents' Constitution](https://linnoff88-dev.github.io/arckhe-constituicao-agentes/guia/)](https://linnoff88-dev.github.io/arckhe-constituicao-agentes/
 
 **ðŸ‡§ðŸ‡· [Português](README.md) Â· ðŸ‡ºðŸ‡¸ [English](README.en.md) Â· ðŸ‡ªðŸ‡¸ [Espaê±ol](README.es.md)**
 

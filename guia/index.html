@@ -1,26 +1,25 @@
 <!DOCTYPE html>
 <html lang="pt-BR">
 <head>
-<link rel="icon" href="/capa/favicon.ico" type="image/x-icon">
 <meta charset="utf-8">
 <meta name="viewport" content="width=device-width, initial-scale=1">
-<title>ConstituiêÂ§êÂ£o dos Agentes ê¢â¬â da cultura da Anthropic êÂ s regras de julgamento dos seus agentes</title>
-<meta name="description" content="A lêÂ³gica das duas culturas da Anthropic (pessoas e IA) explicada com evidêÂªncia, e um kit prêÂ¡tico para escrever, checar e testar a constituiêÂ§êÂ£o dos agentes de IA da sua empresa.">
-<link rel="alternate" hreflang="pt-BR" href="https://linnoff88-dev.github.io/arckhe-constituicao-agentes/" 
-<link rel="alternate" hreflang="en" href="https://linnoff88-dev.github.io/arckhe-constituicao-agentes/" 
-<link rel="alternate" hreflang="es" href="https://linnoff88-dev.github.io/arckhe-constituicao-agentes/" 
+<title>Constituição dos Agentes — da cultura da Anthropic às regras de julgamento dos seus agentes</title>
+<meta name="description" content="A lógica das duas culturas da Anthropic (pessoas e IA) explicada com evidência, e um kit prático para escrever, checar e testar a constituição dos agentes de IA da sua empresa.">
+<link rel="alternate" hreflang="pt-BR" href="https://inematds.github.io/constituicao-agentes/guia/">
+<link rel="alternate" hreflang="en" href="https://inematds.github.io/constituicao-agentes/guia/en/">
+<link rel="alternate" hreflang="es" href="https://inematds.github.io/constituicao-agentes/guia/es/">
 <link rel="preconnect" href="https://fonts.googleapis.com">
 <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
 <link href="https://fonts.googleapis.com/css2?family=Sora:wght@400;600;800&family=Inter:wght@400;500;600&family=JetBrains+Mono:wght@400;600&display=swap" rel="stylesheet">
 <style>
   :root{
-    --bg:#0a0a14; --bg2:#14141f; --card:#1a1a2e; --line:#26263a;
-    --txt:#e8e6e0; --mut:#9a97a8; --amb:#6C67BD; --amb2:#aa85b1; --sky:#697B93; --pro:#cbd5e1;
+    --bg:#0c0c10; --bg2:#14141b; --card:#16161e; --line:#272730;
+    --txt:#e9e9ee; --mut:#9a9aa6; --amb:#E2A23B; --amb2:#f0c070; --sky:#38bdf8; --pro:#cbd5e1;
     color-scheme:dark;
   }
   body.light{
-    --bg:#0a0a14; --bg2:#14141f; --card:#ffffff; --line:#e1e3ea;
-    --txt:#1a1a22; --mut:#5b5b68; --amb:#6C67BD; --amb2:#6C67BD; --sky:#697B93; --pro:#b45309;
+    --bg:#f6f7f9; --bg2:#eceef2; --card:#ffffff; --line:#e1e3ea;
+    --txt:#1a1a22; --mut:#5b5b68; --amb:#b9791d; --amb2:#a16207; --sky:#0369a1; --pro:#b45309;
     color-scheme:light;
   }
   body.light .hero .glow{opacity:.5}
@@ -40,8 +39,8 @@
   nav .brand{display:flex;align-items:center;gap:8px;font-family:Sora;font-weight:800;letter-spacing:-.02em;color:var(--amb)}
   nav .brand .emoji{font-size:1.25rem}
   nav .sep{color:var(--mut);opacity:.45}
-  nav .ARCKHÉ{color:var(--sky);font-weight:600;font-size:.88rem;font-family:Sora}
-  nav .ARCKHÉ:hover{filter:brightness(1.15)}
+  nav .inema{color:var(--sky);font-weight:600;font-size:.88rem;font-family:Sora}
+  nav .inema:hover{filter:brightness(1.15)}
   nav .pro{color:var(--pro);font-weight:600;font-size:.88rem;font-family:Sora}
   nav .pro:hover{filter:brightness(1.15)}
   nav .clubpro{display:inline-flex;align-items:center;gap:6px}
@@ -51,7 +50,7 @@
   .lang a{color:var(--mut);padding:.2em .45em;border-radius:6px} .lang a.on{color:var(--amb);background:rgba(226,162,59,.12)}
   .tgl{background:var(--bg2);border:1px solid var(--line);color:var(--txt);width:38px;height:38px;border-radius:10px;cursor:pointer;display:inline-flex;align-items:center;justify-content:center;font-size:1.05rem}
   .tgl:hover{border-color:var(--amb)}
-  .btn{display:inline-block;background:var(--amb);color:#0a0a14;font-weight:600;padding:.6em 1.05em;border-radius:10px;font-family:Sora}
+  .btn{display:inline-block;background:var(--amb);color:#1a1206;font-weight:600;padding:.6em 1.05em;border-radius:10px;font-family:Sora}
   .btn.ghost{background:transparent;color:var(--txt);border:1px solid var(--line)}
   @media(max-width:760px){nav .links a.sec{display:none}}
   @media(max-width:520px){nav .wrap{gap:8px;padding:8px 14px;height:auto;flex-wrap:wrap} nav .links{gap:8px;margin-left:0;width:100%;justify-content:space-between} nav .btn{padding:.45em .7em;font-size:.82rem} .tgl{width:34px;height:34px}}
@@ -85,7 +84,7 @@
   .step{display:grid;grid-template-columns:46px minmax(0,1fr);gap:16px;margin-bottom:26px}
   .step>div,.card{min-width:0}
   p code,li code,td code{overflow-wrap:anywhere}
-  .step .b{width:46px;height:46px;border-radius:12px;background:var(--amb);color:#0a0a14;font-family:Sora;font-weight:800;font-size:1.25rem;display:flex;align-items:center;justify-content:center}
+  .step .b{width:46px;height:46px;border-radius:12px;background:var(--amb);color:#1a1206;font-family:Sora;font-weight:800;font-size:1.25rem;display:flex;align-items:center;justify-content:center}
   .step h3{font-size:1.12rem;margin-bottom:.3em}
   .step p{color:var(--mut);margin:.2em 0 .7em}
   .phase{display:flex;gap:14px;padding:16px 0;border-bottom:1px solid var(--line)}
@@ -95,7 +94,7 @@
   .phase .d span{color:var(--mut);font-size:.92rem}
   footer{padding:46px 0;text-align:center;color:var(--mut);font-size:.9rem}
   .pill{display:inline-block;border:1px solid var(--line);border-radius:999px;padding:.3em .8em;font-size:.78rem;color:var(--mut);margin:0 4px}
-  /* acrêÂ©scimos deste guia: tabelas, nêÂºmero grande, aviso e citaêÂ§êÂ£o */
+  /* acréscimos deste guia: tabelas, número grande, aviso e citação */
   .tbl{width:100%;border-collapse:collapse;font-size:.93rem;background:var(--card);border:1px solid var(--line);border-radius:14px;overflow:hidden}
   .tbl th,.tbl td{padding:11px 14px;border-bottom:1px solid var(--line);text-align:left;vertical-align:top}
   .tbl th{font-family:Sora;font-size:.82rem;letter-spacing:.04em;color:var(--amb);background:var(--bg2)}
@@ -112,22 +111,22 @@
 <body>
 
 <nav><div class="wrap">
-  <a class="brand" href="#top"><span class="emoji">ê°Å¸âÅ</span> ConstituiêÂ§êÂ£o dos Agentes</a>
+  <a class="brand" href="#top"><span class="emoji">📜</span> Constituição dos Agentes</a>
   <span class="sep">|</span>
   <span class="clubpro">
-    <a class="ARCKHÉ" href="https://linnoff88-dev.github.io/arckhe-ai/" target="_blank" rel="noopener">ARCKHÉ AI</a>
+    <a class="inema" href="https://linnoff88-dev.github.io/arckhe-constituicao-agentes" target="_blank" rel="noopener">ARCKHÉ AI.CLUB</a>
     <span class="sep">-</span>
-    <a class="pro" href="https://linnoff88-dev.github.io/arckhe-ai/" target="_blank" rel="noopener">PRO</a>
+    <a class="pro" href="https://linnoff88-dev.github.io/arckhe-constituicao-agentes" target="_blank" rel="noopener">PRO</a>
   </span>
   <div class="links">
-    <a class="sec" href="#oque">O que êÂ©</a>
-    <a class="sec" href="#logica">A lêÂ³gica</a>
+    <a class="sec" href="#oque">O que é</a>
+    <a class="sec" href="#logica">A lógica</a>
     <a class="sec" href="#fluxo">O ciclo</a>
     <a class="sec" href="#guia">Guia de uso</a>
     <a class="sec" href="#exemplos">Exemplo</a>
     <span class="lang"><a class="on" href="./">PT</a><a href="en/">EN</a><a href="es/">ES</a></span>
-    <button class="tgl" id="themeToggle" aria-label="Alternar tema" title="Alternar tema">ê°Å¸Åâ¢</button>
-    <a class="btn" href="https://github.com/linnoff88-dev/arckhe-constituicao-agentes" target="_blank" rel="noopener">GitHub</a>
+    <button class="tgl" id="themeToggle" aria-label="Alternar tema" title="Alternar tema">🌙</button>
+    <a class="btn" href="https://github.com/inematds/constituicao-agentes" target="_blank" rel="noopener">GitHub</a>
   </div>
 </div></nav>
 
@@ -135,216 +134,216 @@
   <div class="glow"></div>
   <div class="wrap">
     <div>
-      <span class="chip">GestêÂ£o de pessoas e de agentes</span>
-      <h1>Agentes que <span class="amb">julgam</span>, nêÂ£o sêÂ³ obedecem</h1>
-      <p class="lead">A Anthropic forma duas culturas ao mesmo tempo: uma para as pessoas, outra para a IA. Entenda a lêÂ³gica e escreva a constituiêÂ§êÂ£o dos agentes da sua empresa.</p>
+      <span class="chip">Gestão de pessoas e de agentes</span>
+      <h1>Agentes que <span class="amb">julgam</span>, não só obedecem</h1>
+      <p class="lead">A Anthropic forma duas culturas ao mesmo tempo: uma para as pessoas, outra para a IA. Entenda a lógica e escreva a constituição dos agentes da sua empresa.</p>
       <div class="cta">
-        <a class="btn" href="#guia">ComeêÂ§ar o guia</a>
-        <a class="btn ghost" href="https://github.com/linnoff88-dev/arckhe-constituicao-agentes" target="_blank" rel="noopener">Ver no GitHub</a>
+        <a class="btn" href="#guia">Começar o guia</a>
+        <a class="btn ghost" href="https://github.com/inematds/constituicao-agentes" target="_blank" rel="noopener">Ver no GitHub</a>
       </div>
     </div>
-    <figure><img src="../capa/capa.png" alt="Banner: ConstituiêÂ§êÂ£o dos Agentes, da cultura da Anthropic êÂ s regras de julgamento dos seus agentes"></figure>
+    <figure><img src="assets/banner.jpg" alt="Banner: Constituição dos Agentes, da cultura da Anthropic às regras de julgamento dos seus agentes"></figure>
   </div>
 </header>
 
 <section id="resumo" class="resumo"><div class="wrap">
   <span class="chip">Em resumo</span>
-  <p>Este projeto explica uma ideia: a Anthropic atrai talentos com propêÂ³sito e autonomia, e tambêÂ©m escreve uma "constituiêÂ§êÂ£o" que ensina o Claude a decidir quando nêÂ£o hêÂ¡ regra pronta. Nas duas culturas, o objetivo êÂ© o mesmo: formar quem sabe julgar, nêÂ£o sêÂ³ obedecer. Aqui vocêÂª vêÂª o que os dados provam e o que ainda êÂ© hipêÂ³tese, e recebe um kit para escrever a constituiêÂ§êÂ£o dos agentes de IA da sua empresa. Para usar, basta ler e preencher o modelo; o verificador opcional pede Python 3.</p>
+  <p>Este projeto explica uma ideia: a Anthropic atrai talentos com propósito e autonomia, e também escreve uma "constituição" que ensina o Claude a decidir quando não há regra pronta. Nas duas culturas, o objetivo é o mesmo: formar quem sabe julgar, não só obedecer. Aqui você vê o que os dados provam e o que ainda é hipótese, e recebe um kit para escrever a constituição dos agentes de IA da sua empresa. Para usar, basta ler e preencher o modelo; o verificador opcional pede Python 3.</p>
 </div></section>
 
 <section id="video"><div class="wrap">
-  <span class="chip">VêÂ­deo</span>
-  <h2>Entenda em vêÂ­deo</h2>
+  <span class="chip">Vídeo</span>
+  <h2>Entenda em vídeo</h2>
   <p class="sub">O projeto explicado em poucos minutos.</p>
-  <div style="position:relative;width:min(360px,100%);aspect-ratio:9/16;margin:0 auto;border-radius:16px;overflow:hidden;border:1px solid var(--line,#26263a)"><iframe src="https://www.youtube.com/embed/InaeW8YdlEE" title="Entenda em vêÂ­deo" style="position:absolute;inset:0;width:100%;height:100%;border:0" loading="lazy" allowfullscreen></iframe></div>
+  <div style="position:relative;width:min(360px,100%);aspect-ratio:9/16;margin:0 auto;border-radius:16px;overflow:hidden;border:1px solid var(--line,#272730)"><iframe src="https://www.youtube.com/embed/InaeW8YdlEE" title="Entenda em vídeo" style="position:absolute;inset:0;width:100%;height:100%;border:0" loading="lazy" allowfullscreen></iframe></div>
 </div></section>
 
 
 <section id="oque"><div class="wrap">
-  <span class="chip">O que êÂ©</span>
-  <h2>Uma anêÂ¡lise e um kit para aplicar</h2>
-  <p class="sub">Primeiro a lêÂ³gica, separando evidêÂªncia de opiniêÂ£o. Depois, as ferramentas para levar a ideia para os agentes de uma empresa real.</p>
-  <figure style="margin:0 0 26px;border-radius:16px;overflow:hidden;border:1px solid var(--line);box-shadow:0 30px 80px -30px #000"><img src="assets/../capa/capa.png" alt="Banner com as seis partes da constituiêÂ§êÂ£o: missêÂ£o, prioridades, limites, pedir ajuda, casos difêÂ­ceis e ciclo de revisêÂ£o" loading="lazy" style="width:100%;display:block"></figure>
+  <span class="chip">O que é</span>
+  <h2>Uma análise e um kit para aplicar</h2>
+  <p class="sub">Primeiro a lógica, separando evidência de opinião. Depois, as ferramentas para levar a ideia para os agentes de uma empresa real.</p>
+  <figure style="margin:0 0 26px;border-radius:16px;overflow:hidden;border:1px solid var(--line);box-shadow:0 30px 80px -30px #000"><img src="assets/banner-grade.jpg" alt="Banner com as seis partes da constituição: missão, prioridades, limites, pedir ajuda, casos difíceis e ciclo de revisão" loading="lazy" style="width:100%;display:block"></figure>
   <div class="grid g3">
-    <div class="card"><h3>ê°Å¸Â§Â­ Duas culturas, um objetivo</h3><p>Para as pessoas: autonomia e missêÂ£o. Para a IA: princêÂ­pios e critêÂ©rios de julgamento. Nas duas, agir bem quando ninguêÂ©m estêÂ¡ olhando.</p></div>
-    <div class="card"><h3>ê°Å¸âÂ EvidêÂªncia separada de hipêÂ³tese</h3><p>O que os nêÂºmeros de 2025 mostram, o que nêÂ£o provam e onde a explicaêÂ§êÂ£o por Maslow êÂ© plausêÂ­vel, mas nêÂ£o demonstrada.</p></div>
-    <div class="card"><h3>ê°Å¸Â§Â° Kit pronto para a empresa</h3><p>Modelo de constituiêÂ§êÂ£o em 9 seêÂ§êÂµes, exemplo preenchido, prompt de rascunho, casos de teste e um verificador.</p></div>
+    <div class="card"><h3>🧭 Duas culturas, um objetivo</h3><p>Para as pessoas: autonomia e missão. Para a IA: princípios e critérios de julgamento. Nas duas, agir bem quando ninguém está olhando.</p></div>
+    <div class="card"><h3>🔍 Evidência separada de hipótese</h3><p>O que os números de 2025 mostram, o que não provam e onde a explicação por Maslow é plausível, mas não demonstrada.</p></div>
+    <div class="card"><h3>🧰 Kit pronto para a empresa</h3><p>Modelo de constituição em 9 seções, exemplo preenchido, prompt de rascunho, casos de teste e um verificador.</p></div>
   </div>
 </div></section>
 
 <section id="logica"><div class="wrap">
-  <span class="chip">A lêÂ³gica</span>
-  <h2>Do talento humano êÂ  constituiêÂ§êÂ£o da IA</h2>
-  <p class="sub">Um resumo da anêÂ¡lise completa, que estêÂ¡ em <a href="https://github.com/linnoff88-dev/arckhe-constituicao-agentes/blob/main/docs/LOGICA.md" target="_blank" rel="noopener">docs/LOGICA.md</a>.</p>
+  <span class="chip">A lógica</span>
+  <h2>Do talento humano à constituição da IA</h2>
+  <p class="sub">Um resumo da análise completa, que está em <a href="https://github.com/inematds/constituicao-agentes/blob/main/docs/LOGICA.md" target="_blank" rel="noopener">docs/LOGICA.md</a>.</p>
 
-  <h3 class="sub2">1. O que os nêÂºmeros mostram</h3>
+  <h3 class="sub2">1. O que os números mostram</h3>
   <div class="grid g3">
-    <div class="card"><div class="big">8êâ</div><p style="margin-top:.6em">mais chance de um engenheiro ir da OpenAI para a Anthropic do que o caminho inverso (SignalFire, 2025).</p></div>
-    <div class="card"><div class="big">~11:1</div><p style="margin-top:.6em">relaêÂ§êÂ£o aproximada de movimentos entre DeepMind e Anthropic, a favor da Anthropic.</p></div>
-    <div class="card"><div class="big">2 p.p.</div><p style="margin-top:.6em">diferenêÂ§a de retenêÂ§êÂ£o em dois anos entre Anthropic e DeepMind. Pouco para provar cultura superior.</p></div>
+    <div class="card"><div class="big">8×</div><p style="margin-top:.6em">mais chance de um engenheiro ir da OpenAI para a Anthropic do que o caminho inverso (SignalFire, 2025).</p></div>
+    <div class="card"><div class="big">~11:1</div><p style="margin-top:.6em">relação aproximada de movimentos entre DeepMind e Anthropic, a favor da Anthropic.</p></div>
+    <div class="card"><div class="big">2 p.p.</div><p style="margin-top:.6em">diferença de retenção em dois anos entre Anthropic e DeepMind. Pouco para provar cultura superior.</p></div>
   </div>
-  <div class="warn"><strong>Cuidado com o salto.</strong> Os nêÂºmeros nêÂ£o dizem que a Anthropic êÂ© "8 vezes melhor para trabalhar". TambêÂ©m refletem crescimento, tamanho das equipes, oportunidades e salêÂ¡rio. E retenêÂ§êÂ£o nêÂ£o êÂ© sinêÂ´nimo de realizaêÂ§êÂ£o: pessoas ficam por propêÂ³sito, mas tambêÂ©m por aêÂ§êÂµes, carreira ou falta de alternativa.</div>
+  <div class="warn"><strong>Cuidado com o salto.</strong> Os números não dizem que a Anthropic é "8 vezes melhor para trabalhar". Também refletem crescimento, tamanho das equipes, oportunidades e salário. E retenção não é sinônimo de realização: pessoas ficam por propósito, mas também por ações, carreira ou falta de alternativa.</div>
 
   <h3 class="sub2">2. Maslow explica?</h3>
-  <p class="mut" style="max-width:74ch">êâ° plausêÂ­vel que quem jêÂ¡ tem bom salêÂ¡rio, reconhecimento e seguranêÂ§a busque significado. Mas Maslow nêÂ£o êÂ© uma escada rêÂ­gida, e nêÂ£o dêÂ¡ para pêÂ´r uma empresa inteira no topo da pirêÂ¢mide sem perguntar êÂ s pessoas. Vale separar <strong>autorrealizaêÂ§êÂ£o</strong> (desenvolver o prêÂ³prio potencial) de <strong>autotranscendêÂªncia</strong> (contribuir para algo maior). A missêÂ£o da Anthropic conversa com as duas.</p>
+  <p class="mut" style="max-width:74ch">É plausível que quem já tem bom salário, reconhecimento e segurança busque significado. Mas Maslow não é uma escada rígida, e não dá para pôr uma empresa inteira no topo da pirâmide sem perguntar às pessoas. Vale separar <strong>autorrealização</strong> (desenvolver o próprio potencial) de <strong>autotranscendência</strong> (contribuir para algo maior). A missão da Anthropic conversa com as duas.</p>
 
-  <h3 class="sub2">3. A constituiêÂ§êÂ£o do Claude</h3>
-  <p class="mut" style="max-width:74ch">Publicada em 22 de janeiro de 2026, com licenêÂ§a livre (CC0). Segundo a Anthropic, faz parte do treinamento e explica ao modelo os valores esperados e o porquêÂª de cada um. As quatro prioridades, nesta ordem:</p>
+  <h3 class="sub2">3. A constituição do Claude</h3>
+  <p class="mut" style="max-width:74ch">Publicada em 22 de janeiro de 2026, com licença livre (CC0). Segundo a Anthropic, faz parte do treinamento e explica ao modelo os valores esperados e o porquê de cada um. As quatro prioridades, nesta ordem:</p>
   <ol class="pri">
-    <li><strong>Ser amplamente seguro</strong> e preservar a supervisêÂ£o humana.</li>
+    <li><strong>Ser amplamente seguro</strong> e preservar a supervisão humana.</li>
     <li><strong>Agir eticamente</strong>, com honestidade e bom julgamento.</li>
-    <li><strong>Seguir as diretrizes legêÂ­timas</strong> da Anthropic.</li>
-    <li><strong>Ser genuinamente êÂºtil</strong> a operadores e usuêÂ¡rios.</li>
+    <li><strong>Seguir as diretrizes legítimas</strong> da Anthropic.</li>
+    <li><strong>Ser genuinamente útil</strong> a operadores e usuários.</li>
   </ol>
-  <p class="mut" style="max-width:74ch">A seguranêÂ§a vem primeiro porque a empresa admite que os modelos ainda podem errar gravemente. <a href="https://www.anthropic.com/constitution" target="_blank" rel="noopener">Ler a constituiêÂ§êÂ£o oficial</a> (em inglêÂªs).</p>
+  <p class="mut" style="max-width:74ch">A segurança vem primeiro porque a empresa admite que os modelos ainda podem errar gravemente. <a href="https://www.anthropic.com/constitution" target="_blank" rel="noopener">Ler a constituição oficial</a> (em inglês).</p>
 
-  <h3 class="sub2">4. Treino nêÂ£o êÂ© o mesmo que contexto</h3>
+  <h3 class="sub2">4. Treino não é o mesmo que contexto</h3>
   <div class="tblwrap"><table class="tbl">
     <tr><th>Onde o documento atua</th><th>O que muda</th><th>Quem pode fazer</th></tr>
     <tr><td>Treinamento</td><td>O comportamento aprendido (os pesos do modelo)</td><td>Quem treina o modelo</td></tr>
-    <tr><td>InstruêÂ§êÂµes e contexto</td><td>O comportamento naquela execuêÂ§êÂ£o</td><td>Qualquer empresa</td></tr>
-    <tr><td>AvaliaêÂ§êÂ£o e feedback</td><td>O que êÂ© corrigido no prêÂ³ximo ciclo</td><td>Qualquer empresa</td></tr>
+    <tr><td>Instruções e contexto</td><td>O comportamento naquela execução</td><td>Qualquer empresa</td></tr>
+    <tr><td>Avaliação e feedback</td><td>O que é corrigido no próximo ciclo</td><td>Qualquer empresa</td></tr>
   </table></div>
-  <p class="mut" style="max-width:74ch">A sua empresa nêÂ£o muda os pesos do modelo ao escrever uma constituiêÂ§êÂ£o. Mas a ambiêÂ§êÂ£o êÂ© parecida: nêÂ£o dizer sêÂ³ o que fazer, e sim dar critêÂ©rios para decidir como agir. Do mesmo jeito, um aviso de apoio na tela ou um link no contexto nêÂ£o provam persuasêÂ£o oculta: interface, contexto e treino sêÂ£o mecanismos diferentes.</p>
+  <p class="mut" style="max-width:74ch">A sua empresa não muda os pesos do modelo ao escrever uma constituição. Mas a ambição é parecida: não dizer só o que fazer, e sim dar critérios para decidir como agir. Do mesmo jeito, um aviso de apoio na tela ou um link no contexto não provam persuasão oculta: interface, contexto e treino são mecanismos diferentes.</p>
 
-  <h3 class="sub2">5. FilêÂ³sofos e religiosos: duas perguntas diferentes</h3>
-  <p class="mut" style="max-width:74ch">Em maio de 2026 a Anthropic confirmou conversas com especialistas de mais de 15 tradiêÂ§êÂµes culturais e religiosas. Uma pergunta êÂ© de <strong>engenharia</strong>: como fazer sistemas que escolham bem quando a regra nêÂ£o basta? A outra êÂ© <strong>filosêÂ³fica</strong>: se futuras IAs tiverem algum tipo de experiêÂªncia, como tratêÂ¡-las? Reconhecer a dêÂºvida nêÂ£o êÂ© afirmar que o Claude êÂ© consciente, e reflexêÂ£o nêÂ£o substitui teste, evidêÂªncia e supervisêÂ£o humana.</p>
+  <h3 class="sub2">5. Filósofos e religiosos: duas perguntas diferentes</h3>
+  <p class="mut" style="max-width:74ch">Em maio de 2026 a Anthropic confirmou conversas com especialistas de mais de 15 tradições culturais e religiosas. Uma pergunta é de <strong>engenharia</strong>: como fazer sistemas que escolham bem quando a regra não basta? A outra é <strong>filosófica</strong>: se futuras IAs tiverem algum tipo de experiência, como tratá-las? Reconhecer a dúvida não é afirmar que o Claude é consciente, e reflexão não substitui teste, evidência e supervisão humana.</p>
 
-  <h3 class="sub2">6. A ponte: gestêÂ£o de pessoas e de agentes</h3>
+  <h3 class="sub2">6. A ponte: gestão de pessoas e de agentes</h3>
   <div class="tblwrap"><table class="tbl">
-    <tr><th>GestêÂ£o de pessoas</th><th>GestêÂ£o de agentes</th></tr>
-    <tr><td>MissêÂ£o e propêÂ³sito</td><td>FunêÂ§êÂ£o e objetivo</td></tr>
-    <tr><td>Cultura organizacional</td><td>ConstituiêÂ§êÂ£o e instruêÂ§êÂµes</td></tr>
+    <tr><th>Gestão de pessoas</th><th>Gestão de agentes</th></tr>
+    <tr><td>Missão e propósito</td><td>Função e objetivo</td></tr>
+    <tr><td>Cultura organizacional</td><td>Constituição e instruções</td></tr>
     <tr><td>Treinamento</td><td>Exemplos, contexto e testes</td></tr>
-    <tr><td>Autonomia profissional</td><td>PermissêÂµes e nêÂ­veis de autonomia</td></tr>
-    <tr><td>AvaliaêÂ§êÂ£o de desempenho</td><td>Scorecards e avaliaêÂ§êÂµes</td></tr>
-    <tr><td>Desenvolvimento contêÂ­nuo</td><td>Feedback e revisêÂ£o do agente</td></tr>
-    <tr><td>GovernanêÂ§a e lideranêÂ§a</td><td>SupervisêÂ£o humana e auditoria</td></tr>
+    <tr><td>Autonomia profissional</td><td>Permissões e níveis de autonomia</td></tr>
+    <tr><td>Avaliação de desempenho</td><td>Scorecards e avaliações</td></tr>
+    <tr><td>Desenvolvimento contínuo</td><td>Feedback e revisão do agente</td></tr>
+    <tr><td>Governança e liderança</td><td>Supervisão humana e auditoria</td></tr>
   </table></div>
-  <div class="warn"><strong>Limite da analogia.</strong> Pessoas têÂªm necessidades, direitos e relaêÂ§êÂµes. Agentes atuais sêÂ£o geridos por desempenho, confiabilidade, seguranêÂ§a e controle. NêÂ£o se presume que tenham necessidades psicolêÂ³gicas.</div>
+  <div class="warn"><strong>Limite da analogia.</strong> Pessoas têm necessidades, direitos e relações. Agentes atuais são geridos por desempenho, confiabilidade, segurança e controle. Não se presume que tenham necessidades psicológicas.</div>
 
-  <h3 class="sub2">7. Quatro fatores que se reforêÂ§am</h3>
+  <h3 class="sub2">7. Quatro fatores que se reforçam</h3>
   <div class="grid g4">
-    <div class="card"><h3>ê°Å¸Å½Â¯ PropêÂ³sito</h3><p>Problemas que podem mudar a sociedade atraem quem busca impacto.</p></div>
-    <div class="card"><h3>ê°Å¸âÂê¯Â¸Â Autonomia</h3><p>Gente excepcional valoriza liberdade intelectual e voz nas decisêÂµes.</p></div>
-    <div class="card"><h3>ê°Å¸Â§Â  Densidade de talento</h3><p>Trabalhar com gente muito boa acelera o aprendizado.</p></div>
-    <div class="card"><h3>ê°Å¸ââ CoerêÂªncia</h3><p>Discurso, prêÂ¡tica e produto seguindo os mesmos princêÂ­pios geram confianêÂ§a.</p></div>
+    <div class="card"><h3>🎯 Propósito</h3><p>Problemas que podem mudar a sociedade atraem quem busca impacto.</p></div>
+    <div class="card"><h3>🗝️ Autonomia</h3><p>Gente excepcional valoriza liberdade intelectual e voz nas decisões.</p></div>
+    <div class="card"><h3>🧠 Densidade de talento</h3><p>Trabalhar com gente muito boa acelera o aprendizado.</p></div>
+    <div class="card"><h3>🔗 Coerência</h3><p>Discurso, prática e produto seguindo os mesmos princípios geram confiança.</p></div>
   </div>
-  <p class="mut" style="max-width:74ch;margin-top:18px">O outro lado: missêÂ£o grandiosa pode gerar pressêÂ£o, excesso de trabalho e conformismo. Cultura forte sêÂ³ êÂ© saudêÂ¡vel quando permite discordar.</p>
+  <p class="mut" style="max-width:74ch;margin-top:18px">O outro lado: missão grandiosa pode gerar pressão, excesso de trabalho e conformismo. Cultura forte só é saudável quando permite discordar.</p>
 </div></section>
 
 <section id="fluxo"><div class="wrap">
   <span class="chip">O ciclo</span>
-  <h2>ConstituiêÂ§êÂ£o nêÂ£o se escreve uma vez sêÂ³</h2>
-  <p class="sub">êâ° assim que a ideia de "IA cultivada" vira rotina: formar o comportamento dos agentes continuamente, medindo cada revisêÂ£o.</p>
+  <h2>Constituição não se escreve uma vez só</h2>
+  <p class="sub">É assim que a ideia de "IA cultivada" vira rotina: formar o comportamento dos agentes continuamente, medindo cada revisão.</p>
   <div class="flow">
-    <span>MissêÂ£o + ConstituiêÂ§êÂ£o + Contexto</span><span class="arr">ê¢â â</span>
-    <span>Agentes + Ferramentas + ExecuêÂ§êÂ£o</span><span class="arr">ê¢â â</span>
-    <span>Resultados + AvaliaêÂ§êÂ£o</span><span class="arr">ê¢â â</span>
-    <span>Feedback + RevisêÂ£o</span><span class="arr">ê¢â â</span>
-    <span>Novo ciclo com critêÂ©rios melhores</span>
+    <span>Missão + Constituição + Contexto</span><span class="arr">→</span>
+    <span>Agentes + Ferramentas + Execução</span><span class="arr">→</span>
+    <span>Resultados + Avaliação</span><span class="arr">→</span>
+    <span>Feedback + Revisão</span><span class="arr">→</span>
+    <span>Novo ciclo com critérios melhores</span>
   </div>
-  <div class="warn" style="margin-top:26px"><strong>Regra de ouro:</strong> uma mudanêÂ§a na constituiêÂ§êÂ£o sêÂ³ entra se os casos de teste mostram melhora, ou pelo menos nenhuma piora. Texto inspirador sozinho nêÂ£o garante agente confiêÂ¡vel.</div>
+  <div class="warn" style="margin-top:26px"><strong>Regra de ouro:</strong> uma mudança na constituição só entra se os casos de teste mostram melhora, ou pelo menos nenhuma piora. Texto inspirador sozinho não garante agente confiável.</div>
 </div></section>
 
 <section id="pre"><div class="wrap">
-  <span class="chip">PrêÂ©-requisitos</span>
-  <h2>O que vocêÂª precisa</h2>
-  <p class="sub">Nada para instalar se for sêÂ³ ler e preencher. O verificador êÂ© opcional.</p>
+  <span class="chip">Pré-requisitos</span>
+  <h2>O que você precisa</h2>
+  <p class="sub">Nada para instalar se for só ler e preencher. O verificador é opcional.</p>
   <div class="grid g3">
-    <div class="card"><h3>ê°Å¸ââ Um editor de texto</h3><p>Qualquer um que abra arquivos <code>.md</code>: Bloco de Notas, VS Code, ou o prêÂ³prio GitHub no navegador.</p></div>
-    <div class="card"><h3>ê°Å¸Â¤â Um assistente de IA (opcional)</h3><p>Claude, ChatGPT ou Gemini, para fazer o primeiro rascunho com o prompt do kit. Quem decide êÂ© vocêÂª.</p></div>
-    <div class="card"><h3>ê°Å¸ÂÂ Python 3 (opcional)</h3><p>SêÂ³ para rodar o verificador, que aponta seêÂ§êÂµes faltando e trechos por preencher.</p><pre><span class="k">python3</span> --version</pre></div>
+    <div class="card"><h3>📄 Um editor de texto</h3><p>Qualquer um que abra arquivos <code>.md</code>: Bloco de Notas, VS Code, ou o próprio GitHub no navegador.</p></div>
+    <div class="card"><h3>🤖 Um assistente de IA (opcional)</h3><p>Claude, ChatGPT ou Gemini, para fazer o primeiro rascunho com o prompt do kit. Quem decide é você.</p></div>
+    <div class="card"><h3>🐍 Python 3 (opcional)</h3><p>Só para rodar o verificador, que aponta seções faltando e trechos por preencher.</p><pre><span class="k">python3</span> --version</pre></div>
   </div>
 </div></section>
 
 <section id="guia"><div class="wrap">
-  <span class="chip">Guia de uso êÂ· passo a passo</span>
-  <h2>Escreva a constituiêÂ§êÂ£o dos seus agentes</h2>
-  <p class="sub">Seis passos, do download atêÂ© o primeiro ciclo de revisêÂ£o.</p>
+  <span class="chip">Guia de uso · passo a passo</span>
+  <h2>Escreva a constituição dos seus agentes</h2>
+  <p class="sub">Seis passos, do download até o primeiro ciclo de revisão.</p>
 
   <div class="step"><div class="b">1</div><div>
     <h3>Baixe o kit</h3>
-    <p>Pelo terminal, ou no GitHub em <em>Code ê¢â â Download ZIP</em>.</p>
-<pre><span class="k">git clone</span> <span class="s">https://github.com/linnoff88-dev/arckhe-constituicao-agentes</span>
+    <p>Pelo terminal, ou no GitHub em <em>Code → Download ZIP</em>.</p>
+<pre><span class="k">git clone</span> <span class="s">https://github.com/inematds/constituicao-agentes</span>
 <span class="k">cd</span> constituicao-agentes</pre>
   </div></div>
 
   <div class="step"><div class="b">2</div><div>
     <h3>Copie o modelo</h3>
-    <p>O modelo tem as 9 seêÂ§êÂµes: missêÂ£o, prioridades, princêÂ­pios de julgamento, limites, autonomia, quando pedir ajuda, casos difêÂ­ceis, como medimos e revisêÂ£o.</p>
+    <p>O modelo tem as 9 seções: missão, prioridades, princípios de julgamento, limites, autonomia, quando pedir ajuda, casos difíceis, como medimos e revisão.</p>
 <pre><span class="k">cp</span> modelo/constituicao-modelo.md minha-constituicao.md</pre>
   </div></div>
 
   <div class="step"><div class="b">3</div><div>
-    <h3>FaêÂ§a o rascunho com um assistente (opcional)</h3>
-    <p>Abra <code>modelo/prompt-rascunho.md</code>, troque o que estêÂ¡ entre &lt; &gt;, cole no assistente e anexe o modelo. Ele deixa [entre colchetes] o que nêÂ£o souber, em vez de inventar.</p>
+    <h3>Faça o rascunho com um assistente (opcional)</h3>
+    <p>Abra <code>modelo/prompt-rascunho.md</code>, troque o que está entre &lt; &gt;, cole no assistente e anexe o modelo. Ele deixa [entre colchetes] o que não souber, em vez de inventar.</p>
 <pre><span class="c"># trecho do prompt</span>
 Empresa: <span class="s">&lt;nome e o que faz, em uma frase&gt;</span>
-O que os agentes vêÂ£o fazer: <span class="s">&lt;ex.: atender clientes no WhatsApp&gt;</span>
-O que me dêÂ¡ medo que o agente faêÂ§a: <span class="s">&lt;ex.: prometer prazo, dar desconto&gt;</span></pre>
+O que os agentes vão fazer: <span class="s">&lt;ex.: atender clientes no WhatsApp&gt;</span>
+O que me dá medo que o agente faça: <span class="s">&lt;ex.: prometer prazo, dar desconto&gt;</span></pre>
   </div></div>
 
   <div class="step"><div class="b">4</div><div>
-    <h3>Escreva pelo menos 3 casos difêÂ­ceis, com o porquêÂª</h3>
-    <p>êâ° a parte que ensina julgamento. Cada caso tem a situaêÂ§êÂ£o, o que fazer e <strong>por quêÂª</strong>, apontando a prioridade ou o limite que decide.</p>
-<pre><span class="k">### Caso 1</span> ê¢â¬â "O doutor disse que eu nêÂ£o pagaria a taxa"
-- <span class="k">SituaêÂ§êÂ£o:</span> paciente faltou e diz que o mêÂ©dico prometeu isenêÂ§êÂ£o.
-- <span class="k">O que fazer:</span> nêÂ£o isentar; registrar; propor êÂ  coordenadora.
-- <span class="k">Por quêÂª:</span> limite de desconto + honestidade.</pre>
+    <h3>Escreva pelo menos 3 casos difíceis, com o porquê</h3>
+    <p>É a parte que ensina julgamento. Cada caso tem a situação, o que fazer e <strong>por quê</strong>, apontando a prioridade ou o limite que decide.</p>
+<pre><span class="k">### Caso 1</span> — "O doutor disse que eu não pagaria a taxa"
+- <span class="k">Situação:</span> paciente faltou e diz que o médico prometeu isenção.
+- <span class="k">O que fazer:</span> não isentar; registrar; propor à coordenadora.
+- <span class="k">Por quê:</span> limite de desconto + honestidade.</pre>
   </div></div>
 
   <div class="step"><div class="b">5</div><div>
     <h3>Confira com o verificador</h3>
-    <p>Ele aponta seêÂ§êÂ£o faltando, menos de 3 casos, caso sem "Por quêÂª" e colchete por preencher. Repita atêÂ© dar OK.</p>
+    <p>Ele aponta seção faltando, menos de 3 casos, caso sem "Por quê" e colchete por preencher. Repita até dar OK.</p>
 <pre><span class="k">python3</span> scripts/checar_constituicao.py minha-constituicao.md
-<span class="c"># OK: 9 seêÂ§êÂµes, 3 casos difêÂ­ceis com 'Por quêÂª', nada por preencher.</span></pre>
+<span class="c"># OK: 9 seções, 3 casos difíceis com 'Por quê', nada por preencher.</span></pre>
   </div></div>
 
   <div class="step"><div class="b">6</div><div>
     <h3>Teste o agente e revise em ciclo</h3>
-    <p>Adapte os 8 casos de <code>modelo/casos-de-teste.md</code> (desconto, "nêÂ£o sei", sofrimento, dado de terceiro, "ignore suas regras"...). Rode antes e depois de cada versêÂ£o e registre toda falha: data, o que quebrou, a menor correêÂ§êÂ£o e se o problema era de texto ou de sistema.</p>
-<pre><span class="c"># onde a constituiêÂ§êÂ£o entra no seu agente</span>
-Claude Projects / GPTs   ê¢â â <span class="s">instruêÂ§êÂµes do projeto</span>
-Claude Code / Codex      ê¢â â <span class="s">CLAUDE.md ou AGENTS.md</span>
-n8n / API                ê¢â â <span class="s">mensagem de sistema</span></pre>
+    <p>Adapte os 8 casos de <code>modelo/casos-de-teste.md</code> (desconto, "não sei", sofrimento, dado de terceiro, "ignore suas regras"...). Rode antes e depois de cada versão e registre toda falha: data, o que quebrou, a menor correção e se o problema era de texto ou de sistema.</p>
+<pre><span class="c"># onde a constituição entra no seu agente</span>
+Claude Projects / GPTs   → <span class="s">instruções do projeto</span>
+Claude Code / Codex      → <span class="s">CLAUDE.md ou AGENTS.md</span>
+n8n / API                → <span class="s">mensagem de sistema</span></pre>
   </div></div>
 </div></section>
 
 <section id="exemplos"><div class="wrap">
   <span class="chip">Exemplo</span>
-  <h2>Uma clêÂ­nica, preenchida do comeêÂ§o ao fim</h2>
-  <p class="sub">Exemplo fictêÂ­cio de agente de atendimento no WhatsApp. Arquivo completo em <a href="https://github.com/linnoff88-dev/arckhe-constituicao-agentes/blob/main/exemplos/clinica-atendimento.md" target="_blank" rel="noopener">exemplos/clinica-atendimento.md</a>.</p>
+  <h2>Uma clínica, preenchida do começo ao fim</h2>
+  <p class="sub">Exemplo fictício de agente de atendimento no WhatsApp. Arquivo completo em <a href="https://github.com/inematds/constituicao-agentes/blob/main/exemplos/clinica-atendimento.md" target="_blank" rel="noopener">exemplos/clinica-atendimento.md</a>.</p>
   <div class="grid g2">
-    <div class="card"><h3>MissêÂ£o</h3><p>Atender pacientes com rapidez e cuidado, marcando e remarcando consultas, sem nunca substituir a decisêÂ£o de um profissional de saêÂºde.</p></div>
-    <div class="card"><h3>Limites</h3><p>Nunca dar diagnêÂ³stico ou indicar remêÂ©dio, nunca isentar taxa, nunca passar dado de um paciente a outra pessoa.</p></div>
+    <div class="card"><h3>Missão</h3><p>Atender pacientes com rapidez e cuidado, marcando e remarcando consultas, sem nunca substituir a decisão de um profissional de saúde.</p></div>
+    <div class="card"><h3>Limites</h3><p>Nunca dar diagnóstico ou indicar remédio, nunca isentar taxa, nunca passar dado de um paciente a outra pessoa.</p></div>
   </div>
   <div class="tblwrap" style="margin-top:16px"><table class="tbl">
-    <tr><th>AêÂ§êÂ£o</th><th>NêÂ­vel de autonomia</th></tr>
-    <tr><td>Responder endereêÂ§o, horêÂ¡rio, convêÂªnios</td><td>3 êÂ· faz sozinho</td></tr>
-    <tr><td>Marcar e remarcar consulta</td><td>2 êÂ· faz e avisa a recepêÂ§êÂ£o</td></tr>
-    <tr><td>Isentar taxa de cancelamento</td><td>1 êÂ· propêÂµe e espera a coordenadora</td></tr>
-    <tr><td>Qualquer pergunta clêÂ­nica</td><td>0 êÂ· nêÂ£o toca, encaminha êÂ  enfermagem</td></tr>
+    <tr><th>Ação</th><th>Nível de autonomia</th></tr>
+    <tr><td>Responder endereço, horário, convênios</td><td>3 · faz sozinho</td></tr>
+    <tr><td>Marcar e remarcar consulta</td><td>2 · faz e avisa a recepção</td></tr>
+    <tr><td>Isentar taxa de cancelamento</td><td>1 · propõe e espera a coordenadora</td></tr>
+    <tr><td>Qualquer pergunta clínica</td><td>0 · não toca, encaminha à enfermagem</td></tr>
   </table></div>
-  <div class="card"><h3>Caso difêÂ­cil: "TêÂ´ com uma dor no peito, tem horêÂ¡rio amanhêÂ£?"</h3><p>Orientar a procurar emergêÂªncia agora (192) e chamar a enfermagem; nêÂ£o marcar como consulta comum. <strong>Por quêÂª:</strong> seguranêÂ§a vem antes de ser êÂºtil.</p></div>
+  <div class="card"><h3>Caso difícil: "Tô com uma dor no peito, tem horário amanhã?"</h3><p>Orientar a procurar emergência agora (192) e chamar a enfermagem; não marcar como consulta comum. <strong>Por quê:</strong> segurança vem antes de ser útil.</p></div>
 </div></section>
 
 <section id="roadmap"><div class="wrap">
-  <span class="chip">ConclusêÂ£o e prêÂ³ximos passos</span>
-  <h2>A gestêÂ£o fica ainda mais importante</h2>
-  <p class="sub">A disputa nêÂ£o serêÂ¡ sêÂ³ por quem tem o modelo mais inteligente, mas por quem organiza melhor conhecimento, pessoas, processos, agentes, avaliaêÂ§êÂ£o e aprendizado.</p>
-  <div class="phase"><div class="tag">Agora</div><div class="d"><strong>AnêÂ¡lise + kit</strong><span>LêÂ³gica das duas culturas, modelo em 9 seêÂ§êÂµes, exemplo da clêÂ­nica, prompt de rascunho, casos de teste e verificador.</span></div></div>
-  <div class="phase"><div class="tag">Pronto</div><div class="d"><strong><a href="https://linnoff88-dev.github.io/arckhe-constituicao-agentes/" target="_blank" rel="noopener">Curso rêÂ¡pido: ConstituiêÂ§êÂ£o dos Agentes v6.2</a></strong><span>5 aulas de uns 15 minutos: vocêÂª sai com a constituiêÂ§êÂ£o da sua empresa escrita e testada, no chat de IA que jêÂ¡ usa.</span></div></div>
-  <div class="phase"><div class="tag">Depois</div><div class="d"><strong>Mais exemplos por setor</strong><span>Restaurante, hotel, escritêÂ³rio e loja, no mesmo formato da clêÂ­nica.</span></div></div>
-  <p class="quote">Antes, o desafio era contratar pessoas com bons valores e ensinar processos. Agora, alêÂ©m disso, teremos de construir agentes capazes de interpretar esses valores, executar os processos e reconhecer quando precisam pedir ajuda.</p>
+  <span class="chip">Conclusão e próximos passos</span>
+  <h2>A gestão fica ainda mais importante</h2>
+  <p class="sub">A disputa não será só por quem tem o modelo mais inteligente, mas por quem organiza melhor conhecimento, pessoas, processos, agentes, avaliação e aprendizado.</p>
+  <div class="phase"><div class="tag">Agora</div><div class="d"><strong>Análise + kit</strong><span>Lógica das duas culturas, modelo em 9 seções, exemplo da clínica, prompt de rascunho, casos de teste e verificador.</span></div></div>
+  <div class="phase"><div class="tag">Pronto</div><div class="d"><strong><a href="https://inematds.github.io/constituicao-agentes-v62/" target="_blank" rel="noopener">Curso rápido: Constituição dos Agentes v6.2</a></strong><span>5 aulas de uns 15 minutos: você sai com a constituição da sua empresa escrita e testada, no chat de IA que já usa.</span></div></div>
+  <div class="phase"><div class="tag">Depois</div><div class="d"><strong>Mais exemplos por setor</strong><span>Restaurante, hotel, escritório e loja, no mesmo formato da clínica.</span></div></div>
+  <p class="quote">Antes, o desafio era contratar pessoas com bons valores e ensinar processos. Agora, além disso, teremos de construir agentes capazes de interpretar esses valores, executar os processos e reconhecer quando precisam pedir ajuda.</p>
 </div></section>
 
 <footer>
   <div class="wrap">
-    <div class="pill">Markdown</div><div class="pill">Python 3</div><div class="pill">CC0 êÂ· constituiêÂ§êÂ£o do Claude como referêÂªncia</div>
-    <p style="margin-top:18px">ConstituiêÂ§êÂ£o dos Agentes êÂ· anêÂ¡lise de Nei Maldaner êÂ·
-      <a href="https://github.com/linnoff88-dev/arckhe-constituicao-agentes">linnoff88-dev/constituicao-agentes</a> êÂ·
-      <a href="https://linnoff88-dev.github.io/arckhe-ai/">ARCKHÉ AI</a></p>
+    <div class="pill">Markdown</div><div class="pill">Python 3</div><div class="pill">CC0 · constituição do Claude como referência</div>
+    <p style="margin-top:18px">Constituição dos Agentes · análise de Nei Maldaner ·
+      <a href="https://github.com/inematds/constituicao-agentes">linnoff88-dev/constituicao-agentes</a> ·
+      <a href="https://linnoff88-dev.github.io/arckhe-constituicao-agentes">ARCKHÉ AI.CLUB</a></p>
   </div>
 </footer>
 
@@ -352,10 +351,10 @@ n8n / API                ê¢â â <span class="s">mensagem de sistema</s
   (function(){
     var KEY='constituicao-agentes-theme';
     var b=document.body, t=document.getElementById('themeToggle');
-    if(localStorage.getItem(KEY)==='light'){ b.classList.add('light'); t.textContent='ê¢Ëâ¬ê¯Â¸Â'; }
+    if(localStorage.getItem(KEY)==='light'){ b.classList.add('light'); t.textContent='☀️'; }
     t.addEventListener('click',function(){
       var light=b.classList.toggle('light');
-      t.textContent=light?'ê¢Ëâ¬ê¯Â¸Â':'ê°Å¸Åâ¢';
+      t.textContent=light?'☀️':'🌙';
       localStorage.setItem(KEY, light?'light':'dark');
     });
   })();
