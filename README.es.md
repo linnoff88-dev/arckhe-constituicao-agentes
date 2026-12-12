@@ -56,4 +56,4 @@ SignalFire, State of Talent Report 2025 · [Constitución de Claude](https://www
 
 ---
 
-Análisis de Nei Maldaner · [ARCKHÉ AI](https://linnoff88-dev.github.io/arckhe-ai/) · contenido abierto y gratuito.
+Análisis de Nei Maldaner · [ARCKHÉ AI](https://linnoff88-dev.github.io/arckhe-constituicao-agentes/arckhe-ai/) · contenido abierto y gratuito.
